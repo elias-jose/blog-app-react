@@ -1,0 +1,22 @@
+{
+  "blogs": [
+    {
+      "title": "Teste 1",
+      "body": "Teste blog react 1",
+      "author": "Mario",
+      "id": "1"
+    },
+    {
+      "title": "Teste 2",
+      "body": "Teste blog react 2",
+      "author": "Maria",
+      "id": "2"
+    },
+    {
+      "title": "Teste 3",
+      "body": "Teste blog react 3",
+      "author": "Maria",
+      "id": "3"
+    }
+  ]
+}
